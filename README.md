@@ -28,5 +28,5 @@ needing a different layout.
 | A Little Something to Get You Started | Trivial | Web | [README](a-little-something-to-get-you-started-trivial/README.md) |
 | Micro-CMS v1 | Easy | Web | [README](micro-cms-v1-easy/README.md) |
 | Micro-CMS v2 | Moderate | Web | [README](micro-cms-v2-moderate/README.md) |
-| Photo Gallery | Moderate | Web | [README](photo-gallery-moderate/README.md) *(not yet solved)* |
+| Photo Gallery | Moderate | Web | [README](photo-gallery-moderate/README.md) |
 | Postbook | Easy | Web | [README](postbook-easy/README.md) |
